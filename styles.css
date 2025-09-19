@@ -1,0 +1,41 @@
+body {
+    background-color: lightyellow;
+    font-family: Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+}
+
+article {
+    background-color: lightcyan;
+    padding: -100px;
+}
+
+article {
+    padding: 0 10px;
+}
+
+section {
+    display: flex;
+    gap: 8px;
+}
+
+a {
+    text-decoration: none;
+    color: darkblue
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    background-color: lightcyan;
+    padding: -20x;
+    margin-top: auto;
+}
